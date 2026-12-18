@@ -55,6 +55,22 @@ Technologies: HTML, CSS, JavaScript
 
 "View Repository" (https://github.com/AnujSoftware/Anuj-Portfolio)
 
+## 🌐 Live Portfolio
+
+🚀 Check out my portfolio website:
+
+[**Visit My Portfolio**](https://anujsoftware.github.io/Anuj-Portfolio/)
+
+## 📂 My Projects
+
+### Personal Portfolio Website
+
+A personal website showcasing my skills, projects and learning journey.
+
+- **Technologies:** HTML, CSS, JavaScript
+- **Live Website:** https://anujsoftware.github.io/Anuj-Portfolio/
+- **Source Code:** [View on GitHub](https://github.com/AnujSoftware/Anuj-Portfolio)
+
 ---
 
 📚 Currently Learning
